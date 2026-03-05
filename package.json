@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "homepage": "https://bagdangalimullin.github.io/Module_Houses/",
+  "homepage": "https://bagdangalimullin.github.io/Primer_1/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

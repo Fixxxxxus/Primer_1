@@ -7,6 +7,6 @@
   </defs>
   <rect width="1000" height="600" fill="url(#bg5)"/>
   <rect x="300" y="150" width="400" height="300" rx="12" stroke="#f59e0b" stroke-width="2" fill="none" opacity="0.6"/>
-  <text x="500" y="320" text-anchor="middle" fill="#a8a29e" font-size="22" font-family="system-ui,sans-serif">AB02LB5 70O2:C</text>
+  <text x="500" y="320" text-anchor="middle" fill="#a8a29e" font-size="22" font-family="system-ui,sans-serif">Оставьте заявку</text>
   <text x="500" y="360" text-anchor="middle" fill="#78716c" font-size="14">cta.jpg</text>
 </svg>

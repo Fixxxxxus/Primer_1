@@ -11,5 +11,5 @@
   <circle cx="750" cy="200" r="40" stroke="#ea580c" stroke-width="2" fill="none" opacity="0.6"/>
   <line x1="290" y1="200" x2="460" y2="200" stroke="#f59e0b" stroke-width="1" opacity="0.5"/>
   <line x1="540" y1="200" x2="710" y2="200" stroke="#f59e0b" stroke-width="1" opacity="0.5"/>
-  <text x="500" y="300" text-anchor="middle" fill="#a8a29e" font-size="18" font-family="system-ui,sans-serif">0: MB> @01>B05B  how.jpg</text>
+  <text x="500" y="300" text-anchor="middle" fill="#a8a29e" font-size="18" font-family="system-ui,sans-serif">Как это работает — how.jpg</text>
 </svg>
